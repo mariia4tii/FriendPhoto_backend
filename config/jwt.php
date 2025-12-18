@@ -1,0 +1,4 @@
+<?php
+
+$JWT_SECRET = "MY_SUPER_SECRET_KEY"; 
+$JWT_EXPIRE = 60 * 60 * 24 * 30;   
